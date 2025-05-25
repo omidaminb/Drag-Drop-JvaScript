@@ -1,0 +1,13 @@
+@import "tailwindcss";
+
+/* dark mode */
+@custom-variant dark (&:where(.dark, .dark *));
+
+@layer components {
+  .box {
+    cursor: move;
+    user-select: none;
+    width: 160px;
+    z-index: 1;
+  }
+}
