@@ -2,10 +2,6 @@
 
 A simple drag-and-drop image demo built with HTML, JavaScript, and Tailwind CSS.
 
-## Live Demo
-
-[View on Vercel](https://drag-drop-6y7l.vercel.app/)
-
 ## Features
 
 - Drag images freely inside the container
